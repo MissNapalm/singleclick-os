@@ -1,0 +1,51 @@
+.dock {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 61.131px; /* 71.91875px * 0.85 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.6); /* Semitransparent dock background - slightly more opaque for readability */
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+  overflow: hidden;
+  position: relative;
+  }
+
+  
+  .dock-icon {
+    font-size: 28.516px; /* 31.684px * 0.9 */
+    margin: 0 13.579px;  /* 15.975px * 0.85 */
+    color: white; /* Icon color */
+    cursor: pointer;
+    transition: transform 0.3s ease; /* Smooth animation */
+    background: none; /* Ensures no background */
+    border: none; /* Removes any borders */
+    padding: 0; /* Resets padding */
+    outline: none; /* Removes focus outline */
+  position: relative;
+    z-index: 2;
+  }
+  
+.dock-reflective {
+  position: relative;
+  overflow: hidden;
+}
+
+
+.dock-reflective::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 60;
+  height: 100;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 100%);
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  animation: shine-sweep 1.5s cubic-bezier(0.4, 0, 0.2, 1) 1;
+  animation-fill-mode: both;
+}
