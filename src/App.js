@@ -284,7 +284,7 @@ const App = () => {
             <DesktopIcon
               name={icon.name}
               icon={icon.icon}
-              onDoubleClick={() => openWindow(icon.name)}
+              onClick={() => openWindow(icon.name)}
             />
           </div>
         ))}
