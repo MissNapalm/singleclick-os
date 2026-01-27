@@ -3,14 +3,14 @@ export const SecurityContent = () => (
     <div style={{ textAlign: 'center', marginBottom: 25 }}>
       <h1 style={{ fontSize: 24, marginBottom: 8, color: '#fff', fontWeight: 600 }}>Cybersecurity Expertise</h1>
       <p style={{ fontSize: 14, color: '#cccccc', maxWidth: 600, margin: '0 auto' }}>
-        Comprehensive security research, red team operations, and defensive strategies. Experienced in penetration testing, malware research, digital forensics, and blue team defense.
+        Comprehensive security research, red team operations, and defensive strategies. Experienced in penetration testing, ethical malware development, digital forensics, and blue team defense.
       </p>
     </div>
     <div style={{ display: 'grid', gap: 20, marginBottom: 25 }}>
       <div style={{ background: '#252526', padding: 20, borderRadius: 8, border: '1px solid #3e3e42' }}>
         <h3 style={{ fontSize: 16, marginBottom: 10, color: '#0e639c', fontWeight: 600 }}>Penetration Testing & Red Team Operations</h3>
         <p style={{ fontSize: 13, color: '#cccccc', marginBottom: 12, lineHeight: 1.5 }}>
-          Advanced exploitation techniques, bypassing fully patched Windows 11 systems, privilege escalation, lateral movement, and persistence mechanisms.
+          Exploitation techniques, bypassing fully patched Windows 11 systems, privilege escalation, lateral movement, and persistence mechanisms.
         </p>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
           {['Network Exploitation', 'Windows Evasion', 'Privilege Escalation', 'Persistence Techniques'].map(skill => (
@@ -30,9 +30,9 @@ export const SecurityContent = () => (
         </div>
       </div>
       <div style={{ background: '#252526', padding: 20, borderRadius: 8, border: '1px solid #3e3e42' }}>
-        <h3 style={{ fontSize: 16, marginBottom: 10, color: '#0e639c', fontWeight: 600 }}>Mobile & Network Security</h3>
+        <h3 style={{ fontSize: 16, marginBottom: 10, color: '#0e639c', fontWeight: 600 }}>Network Security</h3>
         <p style={{ fontSize: 13, color: '#cccccc', marginBottom: 12, lineHeight: 1.5 }}>
-          Android 14 penetration testing, HTTPS/DNS interception, deauth attacks, and comprehensive network analysis.
+          HTTPS/DNS interception, deauth attacks, and comprehensive network analysis.
         </p>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
           {['Android Exploitation', 'HTTPS Interception', 'DNS Manipulation', 'WiFi Security'].map(skill => (
@@ -43,7 +43,7 @@ export const SecurityContent = () => (
       <div style={{ background: '#252526', padding: 20, borderRadius: 8, border: '1px solid #3e3e42' }}>
         <h3 style={{ fontSize: 16, marginBottom: 10, color: '#0e639c', fontWeight: 600 }}>Digital Forensics & Blue Team</h3>
         <p style={{ fontSize: 13, color: '#cccccc', marginBottom: 12, lineHeight: 1.5 }}>
-          Network traffic analysis, malware reverse engineering, incident response, and defensive security strategies.
+          Network traffic analysis, incident response techniques, and defensive security strategies.
         </p>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
           {['Traffic Analysis', 'Malware Analysis', 'Incident Response', 'DFIR'].map(skill => (
